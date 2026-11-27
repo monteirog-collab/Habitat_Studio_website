@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Habitat Studio · Krajobraz, ekologia i ludzie</title>
+  <meta name="description" content="Habitat Studio, Szczecin. Architektura krajobrazu i ekologia miejska. Landscape architecture and urban ecology.">
+  <link rel="canonical" href="https://habitatstudio.pl/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#f3efe6">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Habitat Studio">
+  <meta property="og:description" content="Krajobraz, ekologia i ludzie. Landscape, ecology and people.">
+  <meta property="og:url" content="https://habitatstudio.pl/">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:locale:alternate" content="en_GB">
+  <style>
+    :root {
+      --paper: #f3efe6;
+      --ink: #1c1f1a;
+      --moss: #5b6b4f;
+      --soil: #8a7560;
+      --line: rgba(91, 107, 79, 0.18);
+      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+      --sans: "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      min-height: 100svh;
+      overflow-x: hidden;
+    }
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 12vh 24px 8vh;
+      position: relative;
+      z-index: 1;
+    }
+    /* The logo is one file: assets/logo.svg. Swap that file to change it. */
+    .logo {
+      display: block;
+      width: min(62vw, 300px);
+      height: auto;
+      margin: 0 0 clamp(40px, 8vh, 72px);
+    }
+    .tagline {
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: clamp(1.35rem, 1.1rem + 1.2vw, 1.9rem);
+      line-height: 1.3;
+      letter-spacing: 0.005em;
+      margin: 0;
+    }
+    .tagline-en {
+      font-family: var(--serif);
+      font-style: italic;
+      color: var(--moss);
+      font-size: clamp(1rem, 0.95rem + 0.4vw, 1.2rem);
+      margin: 0.5em 0 0;
+    }
+    .contact {
+      margin-top: clamp(40px, 7vh, 64px);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6em;
+      padding: 0.95em 1.9em;
+      border: 1px solid var(--ink);
+      border-radius: 999px;
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 0.95rem;
+      letter-spacing: 0.06em;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+    .contact .sep { color: var(--soil); }
+    .contact:hover, .contact:focus-visible { background: var(--ink); color: var(--paper); }
+    .contact:hover .sep, .contact:focus-visible .sep { color: inherit; }
+    .contact:focus-visible { outline: 2px solid var(--moss); outline-offset: 4px; }
+    .email {
+      margin: 1.1em 0 0;
+      font-size: 0.9rem;
+      color: var(--moss);
+    }
+    .email a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--line); }
+    .email a:hover { border-bottom-color: var(--moss); }
+    footer {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      padding: 0 24px 28px;
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      color: var(--soil);
+    }
+    footer span[lang="en"] { opacity: 0.8; }
+    .contours {
+      position: fixed;
+      left: 0; right: 0; bottom: 0;
+      width: 100%;
+      height: 42vh;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .contours path { fill: none; stroke: var(--line); stroke-width: 1; vector-effect: non-scaling-stroke; }
+    @media (prefers-reduced-motion: no-preference) {
+      main > * { animation: rise 0.9s ease both; }
+      main > *:nth-child(2) { animation-delay: 0.12s; }
+      main > *:nth-child(3) { animation-delay: 0.2s; }
+      main > *:nth-child(4) { animation-delay: 0.3s; }
+      main > *:nth-child(5) { animation-delay: 0.36s; }
+      @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    }
+  </style>
+</head>
+<body>
+  <svg class="contours" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 330 C 180 300, 320 360, 520 320 S 860 250, 1020 300 S 1160 330, 1200 310"/>
+    <path d="M0 290 C 200 255, 330 320, 540 280 S 850 210, 1010 260 S 1150 290, 1200 270"/>
+    <path d="M0 250 C 210 215, 350 280, 560 240 S 840 175, 1000 222 S 1140 250, 1200 232"/>
+    <path d="M0 212 C 220 180, 370 240, 580 202 S 830 145, 990 188 S 1130 212, 1200 196"/>
+    <path d="M0 370 C 160 345, 300 395, 500 362 S 870 300, 1030 342 S 1170 368, 1200 352"/>
+  </svg>
+
+  <main>
+    <h1 style="margin:0">
+      <img class="logo" src="assets/logo.svg" alt="Habitat Studio" width="323" height="145">
+    </h1>
+    <p class="tagline">Krajobraz, ekologia i&nbsp;ludzie</p>
+    <p class="tagline-en" lang="en">Landscape, ecology and people</p>
+    <a class="contact" href="mailto:info@habitatstudio.pl">Kontakt <span class="sep" aria-hidden="true">/</span> <span lang="en">Contact</span></a>
+    <p class="email"><a href="mailto:info@habitatstudio.pl">info@habitatstudio.pl</a></p>
+  </main>
+
+  <footer>
+    Szczecin · Pełna strona wkrótce · <span lang="en">Full website coming soon</span>
+  </footer>
+</body>
+</html>
